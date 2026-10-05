@@ -1,0 +1,24 @@
+# Environments
+**/env/
+**/.venv/
+**/venv/
+*.env
+
+# Python bytecode & cache
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__MACOSX/
+
+# Large Datasets and Model weights (>100MB limit on GitHub)
+**/archive.zip
+**/Dataset/
+*.keras
+*.h5

@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Large training dataset & raw zip archives (avoids bloating build context)
+Dataset/
+archive.zip
+*.h5
+*.ipynb
+.ipynb_checkpoints/
+
+# Documentation and markdown
+*.md
+
+# OS and IDE files
+.DS_Store
+.git/
+.gitignore
+.vscode/
+.idea/
+.gemini/
