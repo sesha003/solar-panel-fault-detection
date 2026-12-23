@@ -1,0 +1,155 @@
+{
+  "status": "trained",
+  "architecture": "VGG16 transfer learning",
+  "model_file": "solar_panel_vgg16.keras",
+  "image_size": [
+    224,
+    224
+  ],
+  "output": "probabilities",
+  "class_names": [
+    "Bird-drop",
+    "Clean",
+    "Dusty",
+    "Electrical-damage",
+    "Physical-Damage",
+    "Snow-Covered"
+  ],
+  "trained_at": "2026-12-05T16:04:44+00:00",
+  "tensorflow_version": "2.21.0",
+  "training": {
+    "head_epochs_run": 18,
+    "fine_tune_epochs_run": 17,
+    "unfreeze_from": "block5_conv1",
+    "head_learning_rate": 0.001,
+    "fine_tune_learning_rate": 3e-05,
+    "batch_size": 32,
+    "seed": 42,
+    "augmentation": [
+      "random_flip",
+      "random_rotation",
+      "random_zoom",
+      "random_translation",
+      "random_contrast",
+      "random_brightness"
+    ],
+    "class_weight": {
+      "Bird-drop": 0.711,
+      "Clean": 0.764,
+      "Dusty": 0.782,
+      "Electrical-damage": 1.433,
+      "Physical-Damage": 2.105,
+      "Snow-Covered": 1.2
+    }
+  },
+  "dataset": {
+    "class_counts": {
+      "Bird-drop": 207,
+      "Clean": 193,
+      "Dusty": 190,
+      "Electrical-damage": 103,
+      "Physical-Damage": 69,
+      "Snow-Covered": 123
+    },
+    "splits": {
+      "train": 619,
+      "validation": 133,
+      "test": 133
+    }
+  },
+  "metrics": {
+    "test_accuracy": 0.8496,
+    "test_loss": 0.6506,
+    "macro_f1": 0.8684,
+    "weighted_f1": 0.8533,
+    "best_val_accuracy": 0.8346,
+    "per_class": {
+      "Bird-drop": {
+        "precision": 0.8571,
+        "recall": 0.7742,
+        "f1": 0.8136,
+        "support": 31
+      },
+      "Clean": {
+        "precision": 0.8966,
+        "recall": 0.8966,
+        "f1": 0.8966,
+        "support": 29
+      },
+      "Dusty": {
+        "precision": 0.6757,
+        "recall": 0.8621,
+        "f1": 0.7576,
+        "support": 29
+      },
+      "Electrical-damage": {
+        "precision": 1.0,
+        "recall": 0.8667,
+        "f1": 0.9286,
+        "support": 15
+      },
+      "Physical-Damage": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1": 0.9,
+        "support": 10
+      },
+      "Snow-Covered": {
+        "precision": 1.0,
+        "recall": 0.8421,
+        "f1": 0.9143,
+        "support": 19
+      }
+    },
+    "confusion_matrix": [
+      [
+        24,
+        0,
+        6,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        26,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        1,
+        25,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        13,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        9,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        16
+      ]
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+[server]
+maxUploadSize = 25
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+baseRadius = "0.75rem"
+showSidebarBorder = true
+
+[theme.light]
+primaryColor = "#15803d"
+backgroundColor = "#f6f8f5"
+secondaryBackgroundColor = "#e9f0ea"
+textColor = "#122920"
+
+[theme.light.sidebar]
+backgroundColor = "#eef3ee"
+
+[theme.dark]
+primaryColor = "#22c55e"
+backgroundColor = "#0b1210"
+secondaryBackgroundColor = "#15221d"
+textColor = "#ecfdf5"
+
+[theme.dark.sidebar]
+backgroundColor = "#101a16"

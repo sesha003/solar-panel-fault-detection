@@ -1,0 +1,13 @@
+# Allow-list: only what the container needs is sent to the build context
+*
+!app.py
+!inference.py
+!fault_guide.py
+!requirements.txt
+!.streamlit/
+!models/
+
+# Never ship these even inside allowed folders
+models/checkpoints/
+**/.DS_Store
+**/__pycache__/

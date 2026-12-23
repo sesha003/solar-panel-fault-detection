@@ -1,0 +1,11 @@
+services:
+  solar-panel-inspector:
+    build: .
+    image: solar-panel-inspector-advance:latest
+    container_name: solar-panel-inspector-advance
+    ports:
+      - "8501:8501"
+    volumes:
+      # Mount models read-only so a retrained model is picked up without rebuilding the image
+      - ./models:/app/models:ro
+    restart: unless-stopped
