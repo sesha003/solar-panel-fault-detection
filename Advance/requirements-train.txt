@@ -1,0 +1,6 @@
+# Extra dependencies for notebooks/solar_panel_training.ipynb
+-r requirements.txt
+scikit-learn>=1.5
+matplotlib>=3.9
+seaborn>=0.13
+ipykernel>=6.29
